@@ -1,0 +1,84 @@
+{
+  "trainer": [
+    {
+      "id": "d945",
+      "name": "Sourabh Powar",
+      "email": "spowar@123gmail.com",
+      "password": "sourabh@123",
+      "contact": "6363817458",
+      "subject": "Sql"
+    },
+    {
+      "id": "db70",
+      "name": "",
+      "email": "",
+      "password": "",
+      "contact": "",
+      "subject": ""
+    },
+    {
+      "id": "5360",
+      "name": "Shree",
+      "email": "",
+      "password": "",
+      "contact": "",
+      "subject": ""
+    },
+    {
+      "id": "ed00",
+      "name": "Shreeshail Havale",
+      "email": "shreee@gmail.com",
+      "password": "shreee123",
+      "contact": "22778844554",
+      "subject": "java"
+    },
+    {
+      "id": "d7e7",
+      "name": "sa",
+      "email": "",
+      "password": "",
+      "contact": "",
+      "subject": ""
+    },
+    {
+      "id": "f7f2",
+      "name": "Santosh",
+      "email": "santya@gmail.com",
+      "password": "santya@123",
+      "contact": "1212121212",
+      "subject": "java"
+    },
+    {
+      "id": "2161",
+      "name": "Vishal",
+      "email": "vishal@gmail.com",
+      "password": "Vishal@123",
+      "contact": "5252525252",
+      "subject": "testing"
+    },
+    {
+      "id": "786c",
+      "name": "sudhir",
+      "email": "sudhir@gmail.com",
+      "password": "sudhir@123",
+      "contact": "4141414141",
+      "subject": "java"
+    },
+    {
+      "id": "dc5c",
+      "name": "    sourabh",
+      "email": "spowar066@gmail.com",
+      "password": "sourabh@123",
+      "contact": "6363817458",
+      "subject": "Sql"
+    },
+    {
+      "id": "0c2b",
+      "name": "",
+      "email": "",
+      "password": "",
+      "contact": "",
+      "subject": ""
+    }
+  ]
+}
